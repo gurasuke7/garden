@@ -18,6 +18,7 @@ const SITE = {
 
 // サイト更新履歴（新しい順・最大10件程度を表示）
 const SITE_UPDATES = [
+  { date: "12/13", text: "ルッコラ・スナップエンドウ・ニラ・パセリ・紫蘇・にんにく・小松菜・サンチュの12/13の記録を追加" },
   { date: "12/6", text: "スナップエンドウ（2026年秋蒔き）の定植の記録を追加" },
   { date: "12/5", text: "サンチュ23枚収穫・養液交換、ニラの斑点とアーリーセーフ、にんにく・小松菜・パセリ・紫蘇・ルッコラの12/5の記録を追加" },
   { date: "12/3", text: "ルッコラの養液交換（12/3）の記録を追加" },
@@ -971,6 +972,13 @@ const VEGGIES = [
         text: "プランターに定植した。写真は定植前のトレー（1枚目）と、定植した株（2・3枚目）。",
         photos: ["snapendo2026aki_261206_1.jpg", "snapendo2026aki_261206_2.jpg", "snapendo2026aki_261206_3.jpg"],
       },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "定植した株の様子。",
+        photos: ["snapendo2026aki_261213_1.jpg"],
+      },
     ],
   },
 
@@ -1259,6 +1267,13 @@ const VEGGIES = [
         text: "23枚収穫した。養液の交換も実施した。写真は収穫前（1枚目）と収穫後（2枚目）。",
         photos: ["sanchu2026aki_261205_1.jpg", "sanchu2026aki_261205_2.jpg"],
       },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["sanchu2026aki_261213_1.jpg"],
+      },
     ],
   },
 
@@ -1376,6 +1391,13 @@ const VEGGIES = [
         title: "液肥を実施",
         text: "液肥を実施した。",
         photos: ["parsley2026aki_261205_1.jpg"],
+      },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["parsley2026aki_261213_1.jpg"],
       },
     ],
   },
@@ -1498,6 +1520,13 @@ const VEGGIES = [
         title: "液肥を実施",
         text: "液肥を実施した。",
         photos: ["komatsuna_261205_1.jpg"],
+      },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["komatsuna_261213_1.jpg"],
       },
     ],
   },
@@ -1622,6 +1651,13 @@ const VEGGIES = [
         text: "写真は水耕栽培と土栽培。",
         photos: ["rucola2026aki_261205_1.jpg", "rucola2026aki_261205_2.jpg"],
       },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["rucola2026aki_261213_1.jpg", "rucola2026aki_261213_2.jpg"],
+      },
     ],
   },
 
@@ -1714,6 +1750,13 @@ const VEGGIES = [
         title: "養液側に根が広がっている",
         text: "養液の方で根が広がっているのが見られた。",
         photos: ["garlic_261205_1.jpg", "garlic_261205_2.jpg"],
+      },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["garlic_261213_1.jpg"],
       },
     ],
   },
@@ -2248,6 +2291,13 @@ const VEGGIES = [
         text: "一部に斑点が見られたため、アーリーセーフを実施した。",
         photos: ["nira_261205_1.jpg"],
       },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["nira_261213_1.jpg"],
+      },
     ],
   },
 
@@ -2765,6 +2815,13 @@ const VEGGIES = [
         title: "種ができてきている",
         text: "種ができてきている。",
         photos: ["shiso_261205_1.jpg"],
+      },
+      {
+        date: "12/13",
+        tags: ["grow"],
+        title: "生育中",
+        text: "",
+        photos: ["shiso_261213_1.jpg"],
       },
     ],
   },
